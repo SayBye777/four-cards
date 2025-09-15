@@ -3,38 +3,38 @@ import InfoBox from "./Components/InfoBox";
 
 export default function Home() {
   return (
-    <div className="flex items-center justify-center min-h-screen font-poppins text-[15px]">
-      <div className="flex flex-col gap-10 mb-6">
+    <main className="flex items-center justify-center min-h-screen font-poppins text-[15px]">
+      <section className="flex flex-col gap-10 mb-6">
         <InfoBox />
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-6">
           <ContentBox
-            border="box2"
+            border="border-box2"
             headline="Supervisor"
             content="Monitors activity to identify project roadblocks"
             svg="/icon-supervisor.svg"
           />
           <div className="flex flex-col gap-6 lg:gap-6">
             <ContentBox
-              border="box1"
+              border="border-box1"
               headline="Team Builder"
               content="Scans our talent network to create the optimal team for your project"
               svg="/icon-team-builder.svg"
             />
             <ContentBox
-              border="box3"
+              border="border-box3"
               headline="Karma"
               content="Regularly evaluates our talent to ensure quality"
               svg="/icon-karma.svg"
             />
           </div>
           <ContentBox
-            border="box4"
+            border="border-box4"
             headline="Calculator"
             content="Uses data from past projects to provide better delivery estimates"
             svg="/icon-calculator.svg"
           />
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 }
