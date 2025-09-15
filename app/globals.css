@@ -3,13 +3,26 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --box1: hsl(0, 78%, 62%);
+  --box2: hsl(180, 62%, 55%);
+  --box3: hsl(34, 97%, 64%);
+  --box4: hsl(212, 86%, 64%);
+  --h1grey: hsl(234, 12%, 34%);
+  --pgrey: hsl(212, 6%, 44%);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-box1: var(--box1);
+  --color-box2: var(--box2);
+  --color-box3: var(--box3);
+  --color-box4: var(--box4);
+  --color-h1grey: var(--h1grey);
+  --color-pgrey: var(--pgrey);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-poppins: var(--font-poppins);
 }
 
 @media (prefers-color-scheme: dark) {
